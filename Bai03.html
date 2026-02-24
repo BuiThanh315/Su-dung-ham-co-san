@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+<script>
+    let s = prompt("Nhập chuỗi ký tự");
+    let arr = s.split('');
+    let newArr = arr.map(char => {
+        if (char === char.toUpperCase()) {
+            return char.toLowerCase()
+        } else {
+            return char.toUpperCase();
+        }
+    });
+    document.writeln(newArr.join(''));
+</script>
+</html>
